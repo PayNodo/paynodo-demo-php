@@ -1,0 +1,8 @@
+.env
+.env.*
+!.env.example
+*.pem
+vendor/
+composer.lock
+.phpunit.result.cache
+.DS_Store

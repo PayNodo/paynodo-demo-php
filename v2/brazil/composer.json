@@ -1,0 +1,15 @@
+{
+  "name": "paynodo/demo-brazil-v2-php",
+  "description": "PayNodo Brazil V2 PHP merchant backend demo integration",
+  "type": "project",
+  "require": {
+    "php": ">=8.1",
+    "ext-openssl": "*",
+    "ext-json": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "PayNodo\\Demo\\": "src/"
+    }
+  }
+}
